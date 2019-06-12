@@ -1,15 +1,16 @@
-> class aclass:
->    def __init__(self):
->       self.val = 'avalue'
->
-> aaa = aclass()
-> bbb = aclass()
->
-> Is it possible to put some code inside the aclass to determine
-> is it 'aaa' or 'bbb' that this class is bound to ???
->
+References to Class
+
+class aclass:
+    def __init__(self):
+       self.val = 'avalue'
+
+aaa = aclass()
+bbb = aclass()
+
+Is it possible to put some code inside the aclass to determine
+is it 'aaa' or 'bbb' that this class is bound to ???
+
 > pan
->
 
 Not really, because Python variables don't actually have values: they are
 object references. So there isn't necessarily a one-to-one relationship
